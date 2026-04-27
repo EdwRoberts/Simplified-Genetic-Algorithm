@@ -1,0 +1,20 @@
+[
+{
+  "directory": "C:/Users/crunc/CLionProjects/PA2-C00566470/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.4\\bin\\mingw\\bin\\G__~1.EXE -g -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\PA2_C00566470.dir\\main.cpp.obj -c C:\\Users\\crunc\\CLionProjects\\PA2-C00566470\\main.cpp",
+  "file": "C:/Users/crunc/CLionProjects/PA2-C00566470/main.cpp",
+  "output": "C:/Users/crunc/CLionProjects/PA2-C00566470/cmake-build-debug/CMakeFiles/PA2_C00566470.dir/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/crunc/CLionProjects/PA2-C00566470/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.4\\bin\\mingw\\bin\\G__~1.EXE -g -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\PA2_C00566470.dir\\Dataset.cpp.obj -c C:\\Users\\crunc\\CLionProjects\\PA2-C00566470\\Dataset.cpp",
+  "file": "C:/Users/crunc/CLionProjects/PA2-C00566470/Dataset.cpp",
+  "output": "C:/Users/crunc/CLionProjects/PA2-C00566470/cmake-build-debug/CMakeFiles/PA2_C00566470.dir/Dataset.cpp.obj"
+},
+{
+  "directory": "C:/Users/crunc/CLionProjects/PA2-C00566470/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.4\\bin\\mingw\\bin\\G__~1.EXE -g -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\PA2_C00566470.dir\\Classifier.cpp.obj -c C:\\Users\\crunc\\CLionProjects\\PA2-C00566470\\Classifier.cpp",
+  "file": "C:/Users/crunc/CLionProjects/PA2-C00566470/Classifier.cpp",
+  "output": "C:/Users/crunc/CLionProjects/PA2-C00566470/cmake-build-debug/CMakeFiles/PA2_C00566470.dir/Classifier.cpp.obj"
+}
+]
